@@ -9,4 +9,4 @@ aðal síðurnar
 * http://46.101.193.119/post/editpost <-edit post
 
 
-Sagan ->
+Sagan er í "pages" af wiki-inu
